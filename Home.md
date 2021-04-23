@@ -1,1 +1,1 @@
-Ovo je test!
+# A simple hack for a two column display
